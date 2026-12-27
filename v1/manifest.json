@@ -1,29 +1,29 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-26T21:03:31.358175Z",
-  "run_id": "52007935242-1",
+  "generated_at": "2026-12-27T03:04:21.403075Z",
+  "run_id": "52047733442-1",
   "pipeline_version": "1.0.0",
   "files": [
     {
       "dataset": "market-summary",
       "path": "v1/market-summary.json",
-      "sha256": "3a33ebacf992ccda2a6ce17e372a2e5e66c5192ef0db81d692964b842372b30a",
-      "records": 9585,
+      "sha256": "e815fe44852869d8f197fd41d13f6f84a84e0d1052b6da553087117f2c696563",
+      "records": 9586,
       "bytes": 2743
     },
     {
       "dataset": "skill-trends",
       "path": "v1/skill-trends.json",
-      "sha256": "f29324479932546accd00c761d5cdba59300ed2d1e6c5c9eb6999c1eed1f3434",
+      "sha256": "8d51d13827de681894383fb23ed74bcbd561ef5697198c4d1288f4acae6fab7c",
       "records": 136,
-      "bytes": 72852
+      "bytes": 72849
     },
     {
       "dataset": "jobs",
       "path": "v1/jobs.json",
-      "sha256": "0eb5dd530bc6d3f3cae5bfb446788016cd57862d02a61397a82459ddb79885da",
-      "records": 179,
-      "bytes": 108128
+      "sha256": "766caed9d38ac1e6feb6c827146f1e9eb6c52a5880f0a66c85bf4f4cc3d741da",
+      "records": 174,
+      "bytes": 105466
     }
   ]
 }
